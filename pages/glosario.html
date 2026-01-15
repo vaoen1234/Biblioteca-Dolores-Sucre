@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glosario - Biblioteca Digital</title>
+  <link rel="icon" type="image/png" href="../images/image.png"/>
+  <link rel="stylesheet" href="../css/estilo.css"/>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <a href="../home.html" class="brand">
+      <img src="../images/image.png" alt="UEF Dolores Sucre" class="logo"/>
+      <span>Biblioteca Digital</span>
+    </a>
+    <nav class="menu">
+      <a href="../home.html">Inicio</a>
+      <a href="./conceptos.html">Conceptos</a>
+      <a href="./glosario.html" class="active">Glosario</a>
+      <a href="./recursos.html">Recursos</a>
+      <a href="./juego.html">Juego</a>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner glosario">
+    <div class="banner-text">
+      <h1>Glosario Técnico</h1>
+      <p>Visual FoxPro y gestión del sistema de biblioteca</p>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <main class="content">
+
+    <h2>Glosario de Pantallas del Sistema</h2>
+    <p>
+      En esta sección se describen las principales pantallas que conforman
+      el sistema de gestión de la biblioteca de la Unidad Educativa Fiscal
+      Dolores Sucre, acompañadas de capturas reales del programa.
+    </p>
+
+    <div class="cards">
+
+      <article class="card">
+        <h3>Login del sistema</h3>
+        <p>
+          Pantalla inicial del sistema donde el usuario ingresa sus credenciales
+          para acceder a los módulos de la biblioteca.
+        </p>
+        <img src="../images/login-sistema.png" alt="Pantalla de inicio del sistema"/>
+      </article>
+
+      <article class="card">
+        <h3>Menú principal del sistema</h3>
+        <p>
+          Interfaz principal que permite acceder a los diferentes módulos
+          del sistema de gestión bibliotecaria.
+        </p>
+        <img src="../images/menu-sistema.png" alt="Menú principal del sistema"/>
+      </article>
+
+      <article class="card">
+        <h3>Mantenimiento de Libros</h3>
+        <p>
+          Formulario utilizado para registrar, editar y consultar los libros
+          disponibles en la biblioteca.
+        </p>
+        <img src="../images/mantenimiento-libros.png" alt="Gestión de libros"/>
+      </article>
+
+      <article class="card">
+        <h3>Tipos de Ubicación</h3>
+        <p>
+          Pantalla donde se definen las ubicaciones físicas de los libros
+          dentro de la biblioteca.
+        </p>
+        <img src="../images/tipos-ubicacion.png" alt="Tipos de ubicación"/>
+      </article>
+
+      <article class="card">
+        <h3>Mantenimiento de Grupos</h3>
+        <p>
+          Sección del sistema destinada a la gestión de los grupos operativos,
+          como préstamo, devolución y salida.
+        </p>
+        <img src="../images/mantenimiento-grupos.png" alt="Mantenimiento de grupos"/>
+      </article>
+
+      <article class="card">
+        <h3>Tipos de Transacción</h3>
+        <p>
+          Permite definir los diferentes tipos de transacciones que se realizan
+          dentro del sistema bibliotecario.
+        </p>
+        <img src="../images/tipos-transaccion.png" alt="Tipos de transacción"/>
+      </article>
+
+      <article class="card">
+        <h3>Mantenimiento de Personal</h3>
+        <p>
+          Formulario para el registro y control del personal encargado
+          de la biblioteca.
+        </p>
+        <img src="../images/mantenimiento-personal.png" alt="Gestión de personal"/>
+      </article>
+
+      <article class="card">
+        <h3>Registro de Ingresos</h3>
+        <p>
+          Módulo que permite documentar los ingresos de libros o usuarios
+          al sistema.
+        </p>
+        <img src="../images/registro-ingresos.png" alt="Registro de ingresos"/>
+      </article>
+
+      <article class="card">
+        <h3>Selección de Transacción</h3>
+        <p>
+          Ventana donde se selecciona el tipo de operación que se va a realizar
+          dentro del sistema.
+        </p>
+        <img src="../images/seleccion-transaccion.png" alt="Selección de transacción"/>
+      </article>
+
+      <article class="card">
+        <h3>Ingreso de Movimiento</h3>
+        <p>
+          Formulario para registrar los movimientos detallados de los libros,
+          indicando cantidades y documentos asociados.
+        </p>
+        <img src="../images/ver-ingreso-movimiento.png" alt="Ingreso de movimiento"/>
+      </article>
+
+      <article class="card">
+        <h3>Registro de Egresos</h3>
+        <p>
+          Sección del sistema destinada al control de egresos y préstamos
+          de libros.
+        </p>
+        <img src="../images/registro-egresos.png" alt="Registro de egresos"/>
+      </article>
+
+      <article class="card">
+        <h3>Procesos Especiales</h3>
+        <p>
+          Funciones administrativas avanzadas como reindexación de tablas
+          y creación de usuarios del sistema.
+        </p>
+        <img src="../images/procesos-especiales.png" alt="Procesos especiales"/>
+      </article>
+
+    </div>
+
+    <h2>Observación</h2>
+    <p>
+      Las imágenes presentadas corresponden a capturas reales del sistema
+      y se utilizan con fines explicativos dentro del proyecto de grado.
+    </p>
+
+  </main>
+
+  <!-- VISOR DE IMÁGENES -->
+  <div id="visor-imagen" class="visor hidden">
+    <span class="cerrar">&times;</span>
+    <img id="visor-img" alt="Vista ampliada">
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <small>UEF Dolores Sucre • 2025–2026 • Proyecto de grado Informática</small>
+  </footer>
+
+  <script src="../js/visor.js"></script>
+</body>
+</html>

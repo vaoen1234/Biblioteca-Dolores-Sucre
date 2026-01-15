@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego - Biblioteca Digital</title>
+    <link rel="icon" type="image/png" href="../images/image.png" />
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <script src="../js/juego.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="../home.html" class="brand">
+        <img src="../images/image.png" alt="UEF Dolores Sucre" class="logo" />
+        <span>Biblioteca Digital</span>
+      </a>
+      <nav class="menu">
+        <a href="../home.html">Inicio</a>
+        <a href="./conceptos.html">Conceptos</a>
+        <a href="./glosario.html">Glosario</a>
+        <a href="./recursos.html">Recursos</a>
+        <a href="./juego.html" class="active">Juego</a>
+      </nav>
+    </header>
+
+    <section class="banner juego">
+      <div class="banner-text">
+        <h1>Juego Interactivo</h1>
+        <p>Aprende jugando con la biblioteca</p>
+      </div>
+    </section>
+
+    <main class="content">
+      <h2>Selecciona un juego</h2>
+      <p>Elige el modo de juego y pon a prueba tus conocimientos.</p>
+
+      <!-- Selector de juegos -->
+      <div class="cards">
+        <article class="card">
+          <h3>Clasifica el libro</h3>
+          <p>Arrastra cada título a su categoría correcta.</p>
+          <button class="btn" onclick="iniciarJuego('clasificar')">
+            Jugar
+          </button>
+        </article>
+
+        <article class="card">
+          <h3>Memoria de conceptos</h3>
+          <p>Encuentra las parejas de términos y definiciones.</p>
+          <button class="btn" onclick="iniciarJuego('memoria')">Jugar</button>
+        </article>
+
+        <article class="card">
+          <h3>Preguntas rápidas</h3>
+          <p>Responde correctamente antes de que se acabe el tiempo.</p>
+          <button class="btn" onclick="iniciarJuego('quiz')">Jugar</button>
+        </article>
+      </div>
+
+      <!-- Área dinámica del juego -->
+      <section id="juego" class="zona"></section>
+    </main>
+
+    <div id="modal-juego" class="modal hidden">
+      <div class="modal-box">
+        <h3 id="modal-titulo"></h3>
+        <p id="modal-texto"></p>
+        <button class="btn" onclick="cerrarModal()">Cerrar</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <small
+        >UEF Dolores Sucre • 2025–2026 • Proyecto de grado Informática</small
+      >
+    </footer>
+  </body>
+</html>

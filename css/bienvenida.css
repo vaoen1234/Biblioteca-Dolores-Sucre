@@ -1,0 +1,71 @@
+:root {
+  --bg: #f8fafc;        /* fondo claro */
+  --primary: #1e3a8a;   /* azul institucional */
+  --accent: #c9a227;    /* dorado biblioteca */
+  --text: #1f2937;      /* gris oscuro */
+}
+
+/* Reset */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px circle at 10% 10%, #e5e7eb, var(--bg));
+  color: var(--text);
+  font-family: 'Poppins', system-ui, sans-serif;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+/* Tarjeta de bienvenida */
+.welcome .card {
+  width: min(600px, 90vw);
+  padding: 32px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(30,58,138,0.25); /* azul institucional translúcido */
+  text-align: center;
+  animation: pop 600ms ease-out;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Saludo animado */
+#saludo {
+  font-size: clamp(28px, 6vw, 48px);
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 2.5s ease-in-out infinite;
+}
+
+.sub {
+  margin-top: 8px;
+  opacity: 0.8;
+  color: var(--text);
+}
+
+/* Loader circular */
+.loader {
+  margin: 24px auto 0;
+  width: 72px; height: 72px;
+  border: 6px solid rgba(30,58,138,0.15); /* azul institucional translúcido */
+  border-top-color: var(--accent);        /* dorado biblioteca */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Animaciones */
+@keyframes spin { to { transform: rotate(360deg);} }
+
+@keyframes pop {
+  from { transform: scale(.96); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+@keyframes shine {
+  0%,100% { filter: drop-shadow(0 0 0px rgba(201,162,39,0.2)); }
+  50%     { filter: drop-shadow(0 0 10px rgba(30,58,138,0.5)); }
+}
